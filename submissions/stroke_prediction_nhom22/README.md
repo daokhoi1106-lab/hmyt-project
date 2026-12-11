@@ -13,7 +13,6 @@
 - `report/` — báo cáo cuối kỳ (`ET4248_N22_Stroke_Report_Revised.docx`)
 - `src/` — mã nguồn: notebook `Stroke_detection.ipynb` và tệp dữ liệu `healthcare-dataset-stroke-data.csv`
 - `slides/` — slide thuyết trình
-- `figures/`, `results/` — được notebook tự tạo khi chạy: hình (PNG) và bảng kết quả (CSV)
 
 ## Cách chạy lại (reproducibility)
 
